@@ -1,0 +1,1 @@
+plan tego chaosu api_tradem to taki ogólny komunikator z api a main wywołuje go oczywiscie trzeba tego msg od servera ogarnąć i będzie się to nazywać api_tradem_2
